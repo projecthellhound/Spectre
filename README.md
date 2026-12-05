@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="Assets/Spectre.png" alt="SPECTRE Banner" width="800">
+  <img src="Assets/Banner.png" alt="SPECTRE Banner" width="1500">
 </p>
 
 <p align="center">
